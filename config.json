@@ -1,0 +1,24 @@
+{
+  "origens": ["GRU", "CGH"],
+  "tipos": ["ida_e_volta", "so_ida"],
+  "meses_a_frente": 8,
+  "moeda": "brl",
+  "mercado": "br",
+
+  "antecedencia_minima_dias": 3,
+  "estadia_min_dias": 2,
+  "estadia_max_dias": 21,
+  "max_escalas": 1,
+  "destinos_ignorados": [],
+
+  "desconto_minimo": 0.30,
+  "desconto_minimo_sem_historico": 0.40,
+  "min_dias_historico": 5,
+  "min_meses_comparacao": 4,
+  "janela_historico_dias": 60,
+
+  "realertar_apos_dias": 7,
+  "nova_queda_para_realertar": 0.05,
+  "max_alertas_por_rodada": 5,
+  "usar_ofertas_especiais": true
+}
