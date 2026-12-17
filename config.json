@@ -1,24 +1,80 @@
 {
-  "origens": ["GRU", "CGH"],
-  "tipos": ["ida_e_volta", "so_ida"],
-  "meses_a_frente": 8,
-  "moeda": "brl",
-  "mercado": "br",
+  "radar": {
+    "max_posts_abertos_por_rodada": 10,
+    "avisar_fonte_fora_apos_falhas": 36,
+    "fontes": {
+      "melhores_destinos": {
+        "nome": "Melhores Destinos",
+        "feeds": ["https://www.melhoresdestinos.com.br/feed"],
+        "paginas": ["https://www.melhoresdestinos.com.br/"],
+        "padrao_link": "melhoresdestinos\\.com\\.br/(promocao|milhas)/[^/]+$"
+      },
+      "secret_flying": {
+        "nome": "Secret Flying",
+        "tudo_eh_promo": true,
+        "paginas": ["https://www.secretflying.com/cheap-flights-from/sao-paulo/",
+                    "https://www.secretflying.com/"],
+        "padrao_link": "secretflying\\.com/posts/(?!category)[^/]+$"
+      },
+      "passagens_imperdiveis": {
+        "nome": "Passagens Imperdíveis",
+        "ativa": false,
+        "feeds": ["https://www.passagensimperdiveis.com.br/feed/"],
+        "paginas": ["https://www.passagensimperdiveis.com.br/"],
+        "padrao_link": "passagensimperdiveis\\.com\\.br/[a-z0-9-]{20,}$"
+      },
+      "passageiro_de_primeira": {
+        "nome": "Passageiro de Primeira",
+        "feeds": ["https://passageirodeprimeira.com/feed/"],
+        "paginas": ["https://passageirodeprimeira.com/"],
+        "padrao_link": "passageirodeprimeira\\.com/[a-z0-9-]{20,}$"
+      },
+      "pontos_pra_voar": {
+        "nome": "Pontos pra Voar",
+        "feeds": ["https://pontospravoar.com/feed/"],
+        "paginas": ["https://pontospravoar.com/"],
+        "padrao_link": "pontospravoar\\.com/[a-z0-9-]{20,}$"
+      }
+    }
+  },
 
-  "antecedencia_minima_dias": 3,
-  "estadia_min_dias": 2,
-  "estadia_max_dias": 21,
-  "max_escalas": 1,
-  "destinos_ignorados": [],
+  "bonus": {
+    "programas_origem": ["livelo", "c6", "atomos"],
+    "minimo_percentual": 80
+  },
 
-  "desconto_minimo": 0.30,
-  "desconto_minimo_sem_historico": 0.40,
-  "min_dias_historico": 5,
-  "min_meses_comparacao": 4,
-  "janela_historico_dias": 60,
+  "milhas": {
+    "valor_milheiro": {
+      "smiles": 16,
+      "latam": 25,
+      "azul": 15,
+      "padrao": 18
+    },
+    "alertar_se_milheiro_vale_mais_que_ref_vezes": 1.3,
+    "max_milhas_sem_comparacao": 5000
+  },
 
-  "realertar_apos_dias": 7,
-  "nova_queda_para_realertar": 0.05,
-  "max_alertas_por_rodada": 5,
-  "usar_ofertas_especiais": true
+  "google_flights": {
+    "aeroportos": ["GRU", "CGH"],
+    "intervalo_economica_horas": 4,
+    "buscar_executiva": true,
+    "hora_executiva": 9,
+    "duracao_viagem": 2,
+    "max_escalas": 1,
+    "desconto_minimo": 0.30,
+    "min_observacoes": 4,
+    "janela_historico_dias": 30,
+    "max_confirmacoes_por_rodada": 2,
+    "checar_duas_pessoas": true,
+    "limite_mensal": 250,
+    "reserva_confirmacoes": 30,
+    "areas": [
+      {"id": null, "nome": "qualquer lugar"},
+      {"id": "/m/015fr", "nome": "Brasil"},
+      {"id": "/m/02j9z", "nome": "Europa"},
+      {"id": "/m/059g4", "nome": "América do Norte"},
+      {"id": "/m/06n3y", "nome": "América do Sul"},
+      {"id": "/m/0j0k", "nome": "Ásia"}
+    ]
+  }
 }
