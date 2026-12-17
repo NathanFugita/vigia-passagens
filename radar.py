@@ -286,28 +286,26 @@ def avaliar_milhas(info, precos_dinheiro, cfg):
     milhas, prog, destino = info.get("milhas"), info.get("programa"), info.get("destino")
     if not milhas:
         return None, None
-    trecho = " por trecho" if info.get("so_ida") else " ida e volta"
+    trecho = " o trecho" if info.get("so_ida") else " ida e volta"
     dinheiro = info.get("preco")  # o próprio post às vezes traz "R$ 87 ou 6.580 pontos"
-    origem_preco = "no próprio post"
     if not dinheiro and destino:
         alvo = sem_acento(destino)
         for chave, dados in precos_dinheiro.items():
             if chave == alvo or (len(alvo) > 4 and (alvo in chave or chave in alvo)):
                 dinheiro = dados["preco"] / 2 if info.get("so_ida") else dados["preco"]
-                origem_preco = "no Google Flights"
                 break
     if not dinheiro:
-        return (f"Ainda não tenho preço em dinheiro{' pra ' + destino if destino else ''} pra comparar.", None)
+        return ("Sem preço em dinheiro pra comparar ainda.", None)
     taxas = info.get("taxas") or 0
     valor = (dinheiro - taxas) / (milhas / 1000)
     ref = cfg["milhas"]["valor_milheiro"].get(prog or "", cfg["milhas"]["valor_milheiro"]["padrao"])
-    base = f"Em dinheiro sai ~{reais(dinheiro)}{trecho} ({origem_preco})"
     if valor <= 0:
-        return base + ". Pagar em dinheiro compensa mais.", False
+        return f"Em dinheiro sai {reais(dinheiro)}{trecho}: pague em dinheiro.", False
+    info["milheiro_x_ref"] = valor / ref
     vale = valor >= ref * cfg["milhas"]["alertar_se_milheiro_vale_mais_que_ref_vezes"]
-    veredito = "compensa usar milhas" if valor >= ref else "melhor pagar em dinheiro"
-    return (f"{base}. Cada milheiro vale R$ {valor:.0f} nessa emissão: {veredito} "
-            f"(sua referência: R$ {ref:.0f})."), vale
+    veredito = "use milhas" if valor >= ref else "pague em dinheiro"
+    return (f"Em dinheiro: {reais(dinheiro)}{trecho}. Milheiro rende R$ {valor:.0f} "
+            f"(sua ref. R$ {ref:.0f}): {veredito}."), vale
 
 
 def milhas_interessa(item, info, precos_dinheiro, cfg):
@@ -325,46 +323,58 @@ def milhas_interessa(item, info, precos_dinheiro, cfg):
 
 # ------------------------------------------------------------------ aviso
 
-def montar_aviso(item, info, fonte, precos_dinheiro, cfg):
-    cat = info["cat"]
-    titulo_post = item["titulo"].strip()
-    linhas = []
-    tt = sem_acento(titulo_post)
-    if cat == "erro":
-        ja_diz = any(k in tt for k in ("erro de tarifa", "error fare"))
-        titulo = titulo_post if ja_diz else "ERRO DE TARIFA: " + titulo_post
-        prio, tags = 5, ["rotating_light", "airplane"]
-    elif cat == "relampago":
-        titulo = titulo_post if "relampago" in tt else "Relâmpago: " + titulo_post
-        prio, tags = 5, ["zap", "airplane"]
-    elif cat == "super":
-        titulo, prio, tags = titulo_post, 4, ["airplane"]
-    elif cat == "milhas":
-        titulo, prio, tags = "Milhas: " + titulo_post, 4, ["ticket"]
-    elif cat == "promo":
-        titulo, prio, tags = titulo_post, 3, ["airplane"]
-    elif cat == "bonus":
-        pct = f"{info['pct']}%" if info.get("pct") else ""
-        titulo = f"Bônus {pct} {info['origem'].title()} → {info['destino'].title()}".replace("  ", " ")
-        linhas.append(titulo_post)
-        prio, tags = 4, ["moneybag"]
-    else:  # qualificaveis
-        titulo, prio, tags = "LATAM: pontos qualificáveis em promoção", 3, ["star"]
-        linhas.append(titulo_post)
+COMPRE = "COMPRE JÁ"
+OLHE = "VALE OLHAR"
+SABER = "SÓ PRA SABER"
 
-    if info.get("classe"):
-        linhas.append(f"Classe: {info['classe']}")
-    if info.get("origem") == "talvez":
-        linhas.append("Saída de várias cidades: confira se inclui São Paulo.")
+
+def _curto(t, n=90):
+    t = re.sub(r"\s+", " ", t).strip()
+    return t if len(t) <= n else t[: n - 1].rstrip() + "…"
+
+
+def montar_aviso(item, info, fonte, precos_dinheiro, cfg):
+    """Veredito na frente do título e no máximo 3 linhas."""
+    cat = info["cat"]
+    post = _curto(item["titulo"], 110)
+    linhas = []
+    if cat == "erro":
+        veredito, prio, tags = COMPRE, 5, ["rotating_light"]
+        titulo = post if re.search(r"erro de tarifa|error fare", sem_acento(post)) else "Erro de tarifa: " + post
+    elif cat == "relampago":
+        veredito, prio, tags, titulo = COMPRE, 5, ["zap"], post
+    elif cat == "super":
+        veredito, prio, tags, titulo = OLHE, 4, ["airplane"], post
+    elif cat == "milhas":
+        forte = (info.get("milheiro_x_ref") or 0) >= 2
+        veredito, prio, tags, titulo = (COMPRE, 5, ["ticket"], post) if forte else (OLHE, 4, ["ticket"], post)
+    elif cat == "promo":
+        veredito, prio, tags, titulo = SABER, 2, ["airplane"], post
+    elif cat == "bonus":
+        pct = f"{info['pct']}% " if info.get("pct") else ""
+        titulo = f"Bônus {pct}{info['origem'].title()} → {info['destino'].title()}"
+        veredito, prio, tags = OLHE, 4, ["moneybag"]
+    else:  # qualificaveis
+        veredito, prio, tags, titulo = SABER, 3, ["star"], "LATAM com pontos qualificáveis em promoção"
+
+    # linha 1: o que decide (milhas x dinheiro, ou classe e lugares)
     if cat == "milhas" and info.get("comparacao"):
         linhas.append(info["comparacao"])
-    if cat in ("erro", "relampago", "super", "milhas", "promo"):
-        linhas.append(info.get("assentos") or "Assentos: o post não diz; confira se dá pra 2.")
+    elif cat in ("erro", "relampago", "super", "promo"):
+        partes = []
+        if info.get("classe"):
+            partes.append(info["classe"].capitalize())
+        partes.append("poucos lugares, talvez só 1" if info.get("assentos") else "confira se tem 2 lugares")
+        if info.get("origem") == "talvez":
+            partes.append("veja se sai de SP")
+        linha = " · ".join(partes)
+        linhas.append(linha[0].upper() + linha[1:])
+    # linha 2: aviso de risco, só no erro de tarifa
     if cat == "erro":
-        linhas.append("Erro de tarifa some em horas e a companhia pode cancelar. "
-                      "Não marque hotel até a passagem ser emitida e confirmada.")
-    linhas.append(f"Fonte: {fonte}")
-    return titulo, "\n".join(linhas), prio, tags
+        linhas.append("Pode ser cancelado: não marque hotel antes de emitir.")
+    # linha 3: fonte
+    linhas.append(fonte)
+    return f"{veredito} · {titulo}", "\n".join(linhas[:3]), prio, tags
 
 
 # ------------------------------------------------------------------ rodada
