@@ -68,14 +68,14 @@ def rota(cfg, classe, destino, ida, volta, adultos):
 
 def texto_duas_pessoas(p1, p2):
     if not p2:
-        return "Pra 2 pessoas: não encontrei 2 lugares nessa busca, pode ter só 1 assento nesse preço."
+        return "talvez só 1 lugar"
     r = p2 / p1
     if r <= 1.12:      # Google devolveu preço por pessoa, e é o mesmo
-        return f"Pra 2 pessoas: mesmo preço, {reais(p2 * 2)} no total."
+        return f"2 pessoas: {reais(p2 * 2)}"
     if 1.85 <= r <= 2.2:  # preço total, igual a 2x
-        return f"Pra 2 pessoas: mesmo preço, {reais(p2)} no total."
+        return f"2 pessoas: {reais(p2)}"
     total = p2 if r > 2.2 else p2 * 2
-    return f"Pra 2 pessoas o preço sobe: {reais(total)} no total. Nesse valor pode ter só 1 assento."
+    return f"2 pessoas: {reais(total)} (sobe, talvez só 1 lugar no preço)"
 
 
 def _mediana_anterior(obs):
@@ -164,7 +164,7 @@ def rodar(cfg, simular=False, salvar=True, forcar=None):
             conf = rota(cfg, c["classe"], c["aero"], c["ida"], c["volta"], 1)
             gastas += 1
         preco = c["preco"]
-        linhas = []
+        faixa_txt = None
         if conf and conf["preco"]:
             preco = conf["preco"]
             queda = 1 - preco / c["normal"]
@@ -178,29 +178,24 @@ def rodar(cfg, simular=False, salvar=True, forcar=None):
                 print(f"  {c['nome']}: Google diz que o preço está alto, sem aviso")
                 continue
             if faixa and len(faixa) == 2:
-                linhas.append(f"Pro Google, o normal dessa rota é {reais(faixa[0])} a {reais(faixa[1])}.")
+                faixa_txt = faixa
         elif conf is not None:
             print(f"  {c['nome']}: confirmação sem resultado, sem aviso")
             continue
 
-        rotulo = "" if c["classe"] == "economica" else " em executiva"
-        titulo = f"{c['nome']} por {reais(preco)} ida e volta{rotulo}"
-        corpo = [f"Ida {data_curta(c['ida'])}, volta {data_curta(c['volta'])}",
-                 f"{round(c['queda'] * 100)}% abaixo do normal (costuma {reais(c['normal'])})"]
-        corpo += linhas
+        rotulo = "" if c["classe"] == "economica" else " (executiva)"
+        veredito = "COMPRE JÁ" if c["queda"] >= 0.5 else "VALE OLHAR"
+        titulo = f"{veredito} · {c['nome']} {reais(preco)} ida e volta{rotulo}"
+        normal = f"normal {reais(faixa_txt[0])}–{reais(faixa_txt[1])}" if faixa_txt else f"normal {reais(c['normal'])}"
+        corpo = [f"{data_curta(c['ida'])} → {data_curta(c['volta'])} · {round(c['queda'] * 100)}% abaixo ({normal})"]
         detalhes = [c.get("cia") or ""]
         if c.get("escalas") is not None:
             detalhes.append("direto" if c["escalas"] == 0 else f"{c['escalas']} escala" + ("s" if c["escalas"] > 1 else ""))
-        detalhes.append(duracao(c.get("duracao")))
-        corpo.append(" · ".join(x for x in detalhes if x))
-
         if g["checar_duas_pessoas"] and restantes - gastas > 1 and c["ida"] and c["volta"]:
             dois = rota(cfg, c["classe"], c["aero"], c["ida"], c["volta"], 2)
             gastas += 1
-            corpo.append(texto_duas_pessoas(preco, dois["preco"] if dois else None))
-        else:
-            corpo.append("Pra 2 pessoas: não chequei (cota do mês acabando).")
-        corpo.append("Saindo de Guarulhos ou Congonhas. Confira o aeroporto no link.")
+            detalhes.append(texto_duas_pessoas(preco, dois["preco"] if dois else None))
+        corpo.append(" · ".join(x for x in detalhes if x))
 
         link = (conf or {}).get("url") or c["link"]
         prio = 5 if c["queda"] >= 0.5 else 4
