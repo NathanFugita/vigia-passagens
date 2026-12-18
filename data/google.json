@@ -1,6 +1,288 @@
 {
  "avisos": {},
  "historico": {
+  "economica|aracaju": [
+   [
+    "2026-12-18T03:22:25.430437-03:00",
+    984
+   ]
+  ],
+  "economica|belem": [
+   [
+    "2026-12-18T03:22:25.430437-03:00",
+    752
+   ]
+  ],
+  "economica|belo horizonte": [
+   [
+    "2026-12-18T03:22:25.430437-03:00",
+    453
+   ]
+  ],
+  "economica|boa vista": [
+   [
+    "2026-12-18T03:22:25.430437-03:00",
+    1257
+   ]
+  ],
+  "economica|bonito": [
+   [
+    "2026-12-18T03:22:25.430437-03:00",
+    886
+   ]
+  ],
+  "economica|brasilia": [
+   [
+    "2026-12-18T03:22:25.430437-03:00",
+    633
+   ]
+  ],
+  "economica|cabo frio": [
+   [
+    "2026-12-18T03:22:25.430437-03:00",
+    455
+   ]
+  ],
+  "economica|campo grande": [
+   [
+    "2026-12-18T03:22:25.430437-03:00",
+    788
+   ]
+  ],
+  "economica|caxias do sul": [
+   [
+    "2026-12-18T03:22:25.430437-03:00",
+    557
+   ]
+  ],
+  "economica|cuiaba": [
+   [
+    "2026-12-18T03:22:25.430437-03:00",
+    737
+   ]
+  ],
+  "economica|curitiba": [
+   [
+    "2026-12-18T03:22:25.430437-03:00",
+    467
+   ]
+  ],
+  "economica|fernando de noronha": [
+   [
+    "2026-12-18T03:22:25.430437-03:00",
+    1596
+   ]
+  ],
+  "economica|florianopolis": [
+   [
+    "2026-12-18T03:22:25.430437-03:00",
+    367
+   ]
+  ],
+  "economica|fortaleza": [
+   [
+    "2026-12-18T03:22:25.430437-03:00",
+    836
+   ]
+  ],
+  "economica|foz do iguacu": [
+   [
+    "2026-12-18T03:22:25.430437-03:00",
+    818
+   ]
+  ],
+  "economica|goiania": [
+   [
+    "2026-12-18T03:22:25.430437-03:00",
+    474
+   ]
+  ],
+  "economica|ilheus": [
+   [
+    "2026-12-18T03:22:25.430437-03:00",
+    1152
+   ]
+  ],
+  "economica|imperatriz": [
+   [
+    "2026-12-18T03:22:25.430437-03:00",
+    998
+   ]
+  ],
+  "economica|ji-parana": [
+   [
+    "2026-12-18T03:22:25.430437-03:00",
+    1486
+   ]
+  ],
+  "economica|joao pessoa": [
+   [
+    "2026-12-18T03:22:25.430437-03:00",
+    1033
+   ]
+  ],
+  "economica|joinville": [
+   [
+    "2026-12-18T03:22:25.430437-03:00",
+    397
+   ]
+  ],
+  "economica|juiz de fora": [
+   [
+    "2026-12-18T03:22:25.430437-03:00",
+    580
+   ]
+  ],
+  "economica|londrina": [
+   [
+    "2026-12-18T03:22:25.430437-03:00",
+    572
+   ]
+  ],
+  "economica|macapa": [
+   [
+    "2026-12-18T03:22:25.430437-03:00",
+    1132
+   ]
+  ],
+  "economica|maceio": [
+   [
+    "2026-12-18T03:22:25.430437-03:00",
+    1406
+   ]
+  ],
+  "economica|manaus": [
+   [
+    "2026-12-18T03:22:25.430437-03:00",
+    1094
+   ]
+  ],
+  "economica|maringa": [
+   [
+    "2026-12-18T03:22:25.430437-03:00",
+    617
+   ]
+  ],
+  "economica|natal": [
+   [
+    "2026-12-18T03:22:25.430437-03:00",
+    1055
+   ]
+  ],
+  "economica|navegantes": [
+   [
+    "2026-12-18T03:22:25.430437-03:00",
+    379
+   ]
+  ],
+  "economica|palmas": [
+   [
+    "2026-12-18T03:22:25.430437-03:00",
+    654
+   ]
+  ],
+  "economica|pelotas": [
+   [
+    "2026-12-18T03:22:25.430437-03:00",
+    699
+   ]
+  ],
+  "economica|petrolina": [
+   [
+    "2026-12-18T03:22:25.430437-03:00",
+    964
+   ]
+  ],
+  "economica|porto alegre": [
+   [
+    "2026-12-18T03:22:25.430437-03:00",
+    659
+   ]
+  ],
+  "economica|porto seguro": [
+   [
+    "2026-12-18T03:22:25.430437-03:00",
+    910
+   ]
+  ],
+  "economica|recife": [
+   [
+    "2026-12-18T03:22:25.430437-03:00",
+    1085
+   ]
+  ],
+  "economica|ribeirao preto": [
+   [
+    "2026-12-18T03:22:25.430437-03:00",
+    359
+   ]
+  ],
+  "economica|rio branco": [
+   [
+    "2026-12-18T03:22:25.430437-03:00",
+    1601
+   ]
+  ],
+  "economica|rio de janeiro": [
+   [
+    "2026-12-18T03:22:25.430437-03:00",
+    360
+   ]
+  ],
+  "economica|rondonopolis": [
+   [
+    "2026-12-18T03:22:25.430437-03:00",
+    565
+   ]
+  ],
+  "economica|salvador": [
+   [
+    "2026-12-18T03:22:25.430437-03:00",
+    812
+   ]
+  ],
+  "economica|santarem": [
+   [
+    "2026-12-18T03:22:25.430437-03:00",
+    1272
+   ]
+  ],
+  "economica|sao jose dos campos": [
+   [
+    "2026-12-18T03:22:25.430437-03:00",
+    909
+   ]
+  ],
+  "economica|sao luis": [
+   [
+    "2026-12-18T03:22:25.430437-03:00",
+    860
+   ]
+  ],
+  "economica|sinop": [
+   [
+    "2026-12-18T03:22:25.430437-03:00",
+    907
+   ]
+  ],
+  "economica|teresina": [
+   [
+    "2026-12-18T03:22:25.430437-03:00",
+    877
+   ]
+  ],
+  "economica|uberlandia": [
+   [
+    "2026-12-18T03:22:25.430437-03:00",
+    589
+   ]
+  ],
+  "economica|vitoria": [
+   [
+    "2026-12-18T03:22:25.430437-03:00",
+    473
+   ]
+  ],
   "executiva|amsterda": [
    [
     "2026-12-17T21:55:45.019501-03:00",
@@ -362,16 +644,252 @@
    ]
   ]
  },
- "precos_dinheiro": {},
+ "precos_dinheiro": {
+  "aracaju": {
+   "nome": "Aracaju",
+   "preco": 984,
+   "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "belem": {
+   "nome": "Belém",
+   "preco": 752,
+   "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "belo horizonte": {
+   "nome": "Belo Horizonte",
+   "preco": 453,
+   "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "boa vista": {
+   "nome": "Boa Vista",
+   "preco": 1257,
+   "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "bonito": {
+   "nome": "Bonito",
+   "preco": 886,
+   "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "brasilia": {
+   "nome": "Brasília",
+   "preco": 633,
+   "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "cabo frio": {
+   "nome": "Cabo Frio",
+   "preco": 455,
+   "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "campo grande": {
+   "nome": "Campo Grande",
+   "preco": 788,
+   "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "caxias do sul": {
+   "nome": "Caxias do Sul",
+   "preco": 557,
+   "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "cuiaba": {
+   "nome": "Cuiabá",
+   "preco": 737,
+   "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "curitiba": {
+   "nome": "Curitiba",
+   "preco": 467,
+   "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "fernando de noronha": {
+   "nome": "Fernando de Noronha",
+   "preco": 1596,
+   "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "florianopolis": {
+   "nome": "Florianópolis",
+   "preco": 367,
+   "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "fortaleza": {
+   "nome": "Fortaleza",
+   "preco": 836,
+   "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "foz do iguacu": {
+   "nome": "Foz do Iguaçu",
+   "preco": 818,
+   "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "goiania": {
+   "nome": "Goiânia",
+   "preco": 474,
+   "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "ilheus": {
+   "nome": "Ilhéus",
+   "preco": 1152,
+   "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "imperatriz": {
+   "nome": "Imperatriz",
+   "preco": 998,
+   "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "ji-parana": {
+   "nome": "Ji-Paraná",
+   "preco": 1486,
+   "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "joao pessoa": {
+   "nome": "João Pessoa",
+   "preco": 1033,
+   "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "joinville": {
+   "nome": "Joinville",
+   "preco": 397,
+   "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "juiz de fora": {
+   "nome": "Juiz de Fora",
+   "preco": 580,
+   "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "londrina": {
+   "nome": "Londrina",
+   "preco": 572,
+   "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "macapa": {
+   "nome": "Macapá",
+   "preco": 1132,
+   "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "maceio": {
+   "nome": "Maceió",
+   "preco": 1406,
+   "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "manaus": {
+   "nome": "Manaus",
+   "preco": 1094,
+   "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "maringa": {
+   "nome": "Maringá",
+   "preco": 617,
+   "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "natal": {
+   "nome": "Natal",
+   "preco": 1055,
+   "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "navegantes": {
+   "nome": "Navegantes",
+   "preco": 379,
+   "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "palmas": {
+   "nome": "Palmas",
+   "preco": 654,
+   "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "pelotas": {
+   "nome": "Pelotas",
+   "preco": 699,
+   "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "petrolina": {
+   "nome": "Petrolina",
+   "preco": 964,
+   "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "porto alegre": {
+   "nome": "Porto Alegre",
+   "preco": 659,
+   "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "porto seguro": {
+   "nome": "Porto Seguro",
+   "preco": 910,
+   "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "recife": {
+   "nome": "Recife",
+   "preco": 1085,
+   "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "ribeirao preto": {
+   "nome": "Ribeirão Preto",
+   "preco": 359,
+   "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "rio branco": {
+   "nome": "Rio Branco",
+   "preco": 1601,
+   "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "rio de janeiro": {
+   "nome": "Rio de Janeiro",
+   "preco": 360,
+   "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "rondonopolis": {
+   "nome": "Rondonópolis",
+   "preco": 565,
+   "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "salvador": {
+   "nome": "Salvador",
+   "preco": 812,
+   "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "santarem": {
+   "nome": "Santarém",
+   "preco": 1272,
+   "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "sao jose dos campos": {
+   "nome": "São José dos Campos",
+   "preco": 909,
+   "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "sao luis": {
+   "nome": "São Luís",
+   "preco": 860,
+   "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "sinop": {
+   "nome": "Sinop",
+   "preco": 907,
+   "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "teresina": {
+   "nome": "Teresina",
+   "preco": 877,
+   "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "uberlandia": {
+   "nome": "Uberlândia",
+   "preco": 589,
+   "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "vitoria": {
+   "nome": "Vitória",
+   "preco": 473,
+   "quando": "2026-12-18T03:22:25.430437-03:00"
+  }
+ },
  "rotacao": {
-  "economica": 1,
+  "economica": 2,
   "executiva": 1
  },
  "ultima": {
-  "economica": "2026-12-17T21:55:45.019501-03:00",
+  "economica": "2026-12-18T03:22:25.430437-03:00",
   "executiva": "2026-12-17T21:55:45.019501-03:00"
  },
  "uso": {
-  "2026-12": 2
+  "2026-12": 3
  }
 }
