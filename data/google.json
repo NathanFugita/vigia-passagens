@@ -1,10 +1,28 @@
 {
  "avisos": {},
  "historico": {
+  "economica|amsterda": [
+   [
+    "2026-12-18T10:12:53.202066-03:00",
+    4750
+   ]
+  ],
   "economica|aracaju": [
    [
     "2026-12-18T03:22:25.430437-03:00",
     984
+   ]
+  ],
+  "economica|atenas": [
+   [
+    "2026-12-18T10:12:53.202066-03:00",
+    5320
+   ]
+  ],
+  "economica|barcelona": [
+   [
+    "2026-12-18T10:12:53.202066-03:00",
+    4266
    ]
   ],
   "economica|belem": [
@@ -13,10 +31,22 @@
     752
    ]
   ],
+  "economica|belfast": [
+   [
+    "2026-12-18T10:12:53.202066-03:00",
+    7734
+   ]
+  ],
   "economica|belo horizonte": [
    [
     "2026-12-18T03:22:25.430437-03:00",
     453
+   ]
+  ],
+  "economica|berlim": [
+   [
+    "2026-12-18T10:12:53.202066-03:00",
+    5219
    ]
   ],
   "economica|boa vista": [
@@ -31,10 +61,22 @@
     886
    ]
   ],
+  "economica|bordeus": [
+   [
+    "2026-12-18T10:12:53.202066-03:00",
+    5587
+   ]
+  ],
   "economica|brasilia": [
    [
     "2026-12-18T03:22:25.430437-03:00",
     633
+   ]
+  ],
+  "economica|budapeste": [
+   [
+    "2026-12-18T10:12:53.202066-03:00",
+    6462
    ]
   ],
   "economica|cabo frio": [
@@ -55,6 +97,24 @@
     557
    ]
   ],
+  "economica|caza": [
+   [
+    "2026-12-18T10:12:53.202066-03:00",
+    10318
+   ]
+  ],
+  "economica|copenhague": [
+   [
+    "2026-12-18T10:12:53.202066-03:00",
+    6109
+   ]
+  ],
+  "economica|cracovia": [
+   [
+    "2026-12-18T10:12:53.202066-03:00",
+    6472
+   ]
+  ],
   "economica|cuiaba": [
    [
     "2026-12-18T03:22:25.430437-03:00",
@@ -67,10 +127,40 @@
     467
    ]
   ],
+  "economica|dublin": [
+   [
+    "2026-12-18T10:12:53.202066-03:00",
+    4778
+   ]
+  ],
+  "economica|dubrovnik": [
+   [
+    "2026-12-18T10:12:53.202066-03:00",
+    6729
+   ]
+  ],
+  "economica|edimburgo": [
+   [
+    "2026-12-18T10:12:53.202066-03:00",
+    6160
+   ]
+  ],
+  "economica|estocolmo": [
+   [
+    "2026-12-18T10:12:53.202066-03:00",
+    5477
+   ]
+  ],
   "economica|fernando de noronha": [
    [
     "2026-12-18T03:22:25.430437-03:00",
     1596
+   ]
+  ],
+  "economica|florenca": [
+   [
+    "2026-12-18T10:12:53.202066-03:00",
+    5563
    ]
   ],
   "economica|florianopolis": [
@@ -91,10 +181,40 @@
     818
    ]
   ],
+  "economica|glasgow": [
+   [
+    "2026-12-18T10:12:53.202066-03:00",
+    6108
+   ]
+  ],
   "economica|goiania": [
    [
     "2026-12-18T03:22:25.430437-03:00",
     474
+   ]
+  ],
+  "economica|granada": [
+   [
+    "2026-12-18T10:12:53.202066-03:00",
+    6188
+   ]
+  ],
+  "economica|hamburgo": [
+   [
+    "2026-12-18T10:12:53.202066-03:00",
+    5677
+   ]
+  ],
+  "economica|helsinque": [
+   [
+    "2026-12-18T10:12:53.202066-03:00",
+    4710
+   ]
+  ],
+  "economica|ilha terceira": [
+   [
+    "2026-12-18T10:12:53.202066-03:00",
+    9261
    ]
   ],
   "economica|ilheus": [
@@ -133,6 +253,18 @@
     580
    ]
   ],
+  "economica|lisboa": [
+   [
+    "2026-12-18T10:12:53.202066-03:00",
+    4317
+   ]
+  ],
+  "economica|londres": [
+   [
+    "2026-12-18T10:12:53.202066-03:00",
+    3633
+   ]
+  ],
   "economica|londrina": [
    [
     "2026-12-18T03:22:25.430437-03:00",
@@ -151,16 +283,64 @@
     1406
    ]
   ],
+  "economica|madrid": [
+   [
+    "2026-12-18T10:12:53.202066-03:00",
+    3616
+   ]
+  ],
+  "economica|malta": [
+   [
+    "2026-12-18T10:12:53.202066-03:00",
+    5189
+   ]
+  ],
   "economica|manaus": [
    [
     "2026-12-18T03:22:25.430437-03:00",
     1094
    ]
   ],
+  "economica|manchester": [
+   [
+    "2026-12-18T10:12:53.202066-03:00",
+    5300
+   ]
+  ],
   "economica|maringa": [
    [
     "2026-12-18T03:22:25.430437-03:00",
     617
+   ]
+  ],
+  "economica|milao": [
+   [
+    "2026-12-18T10:12:53.202066-03:00",
+    4466
+   ]
+  ],
+  "economica|moscou": [
+   [
+    "2026-12-18T10:12:53.202066-03:00",
+    9592
+   ]
+  ],
+  "economica|munique": [
+   [
+    "2026-12-18T10:12:53.202066-03:00",
+    5150
+   ]
+  ],
+  "economica|mykonos": [
+   [
+    "2026-12-18T10:12:53.202066-03:00",
+    6189
+   ]
+  ],
+  "economica|napoles": [
+   [
+    "2026-12-18T10:12:53.202066-03:00",
+    5250
    ]
   ],
   "economica|natal": [
@@ -175,10 +355,34 @@
     379
    ]
   ],
+  "economica|nice": [
+   [
+    "2026-12-18T10:12:53.202066-03:00",
+    5183
+   ]
+  ],
+  "economica|oslo": [
+   [
+    "2026-12-18T10:12:53.202066-03:00",
+    6256
+   ]
+  ],
+  "economica|pafos": [
+   [
+    "2026-12-18T10:12:53.202066-03:00",
+    9525
+   ]
+  ],
   "economica|palmas": [
    [
     "2026-12-18T03:22:25.430437-03:00",
     654
+   ]
+  ],
+  "economica|paris": [
+   [
+    "2026-12-18T10:12:53.202066-03:00",
+    4034
    ]
   ],
   "economica|pelotas": [
@@ -193,6 +397,12 @@
     964
    ]
   ],
+  "economica|porto": [
+   [
+    "2026-12-18T10:12:53.202066-03:00",
+    3570
+   ]
+  ],
   "economica|porto alegre": [
    [
     "2026-12-18T03:22:25.430437-03:00",
@@ -205,10 +415,22 @@
     910
    ]
   ],
+  "economica|praga": [
+   [
+    "2026-12-18T10:12:53.202066-03:00",
+    5767
+   ]
+  ],
   "economica|recife": [
    [
     "2026-12-18T03:22:25.430437-03:00",
     1085
+   ]
+  ],
+  "economica|reykjavik": [
+   [
+    "2026-12-18T10:12:53.202066-03:00",
+    6528
    ]
   ],
   "economica|ribeirao preto": [
@@ -229,6 +451,12 @@
     360
    ]
   ],
+  "economica|roma": [
+   [
+    "2026-12-18T10:12:53.202066-03:00",
+    4473
+   ]
+  ],
   "economica|rondonopolis": [
    [
     "2026-12-18T03:22:25.430437-03:00",
@@ -247,6 +475,12 @@
     1272
    ]
   ],
+  "economica|santorini": [
+   [
+    "2026-12-18T10:12:53.202066-03:00",
+    6192
+   ]
+  ],
   "economica|sao jose dos campos": [
    [
     "2026-12-18T03:22:25.430437-03:00",
@@ -257,6 +491,18 @@
    [
     "2026-12-18T03:22:25.430437-03:00",
     860
+   ]
+  ],
+  "economica|sao petersburgo": [
+   [
+    "2026-12-18T10:12:53.202066-03:00",
+    9718
+   ]
+  ],
+  "economica|sevilha": [
+   [
+    "2026-12-18T10:12:53.202066-03:00",
+    4728
    ]
   ],
   "economica|sinop": [
@@ -271,16 +517,46 @@
     877
    ]
   ],
+  "economica|tromsø": [
+   [
+    "2026-12-18T10:12:53.202066-03:00",
+    7547
+   ]
+  ],
   "economica|uberlandia": [
    [
     "2026-12-18T03:22:25.430437-03:00",
     589
    ]
   ],
+  "economica|valencia": [
+   [
+    "2026-12-18T10:12:53.202066-03:00",
+    4424
+   ]
+  ],
+  "economica|veneza": [
+   [
+    "2026-12-18T10:12:53.202066-03:00",
+    4860
+   ]
+  ],
+  "economica|viena": [
+   [
+    "2026-12-18T10:12:53.202066-03:00",
+    5120
+   ]
+  ],
   "economica|vitoria": [
    [
     "2026-12-18T03:22:25.430437-03:00",
     473
+   ]
+  ],
+  "economica|zurique": [
+   [
+    "2026-12-18T10:12:53.202066-03:00",
+    4796
    ]
   ],
   "executiva|amsterda": [
@@ -397,6 +673,12 @@
     16448
    ]
   ],
+  "executiva|fortaleza": [
+   [
+    "2026-12-18T10:12:53.202066-03:00",
+    4894
+   ]
+  ],
   "executiva|hong kong": [
    [
     "2026-12-17T21:55:45.019501-03:00",
@@ -491,6 +773,12 @@
    [
     "2026-12-17T21:55:45.019501-03:00",
     16679
+   ]
+  ],
+  "executiva|manaus": [
+   [
+    "2026-12-18T10:12:53.202066-03:00",
+    20624
    ]
   ],
   "executiva|melbourne": [
@@ -645,20 +933,45 @@
   ]
  },
  "precos_dinheiro": {
+  "amsterda": {
+   "nome": "Amsterdã",
+   "preco": 4750,
+   "quando": "2026-12-18T10:12:53.202066-03:00"
+  },
   "aracaju": {
    "nome": "Aracaju",
    "preco": 984,
    "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "atenas": {
+   "nome": "Atenas",
+   "preco": 5320,
+   "quando": "2026-12-18T10:12:53.202066-03:00"
+  },
+  "barcelona": {
+   "nome": "Barcelona",
+   "preco": 4266,
+   "quando": "2026-12-18T10:12:53.202066-03:00"
   },
   "belem": {
    "nome": "Belém",
    "preco": 752,
    "quando": "2026-12-18T03:22:25.430437-03:00"
   },
+  "belfast": {
+   "nome": "Belfast",
+   "preco": 7734,
+   "quando": "2026-12-18T10:12:53.202066-03:00"
+  },
   "belo horizonte": {
    "nome": "Belo Horizonte",
    "preco": 453,
    "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "berlim": {
+   "nome": "Berlim",
+   "preco": 5219,
+   "quando": "2026-12-18T10:12:53.202066-03:00"
   },
   "boa vista": {
    "nome": "Boa Vista",
@@ -670,10 +983,20 @@
    "preco": 886,
    "quando": "2026-12-18T03:22:25.430437-03:00"
   },
+  "bordeus": {
+   "nome": "Bordéus",
+   "preco": 5587,
+   "quando": "2026-12-18T10:12:53.202066-03:00"
+  },
   "brasilia": {
    "nome": "Brasília",
    "preco": 633,
    "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "budapeste": {
+   "nome": "Budapeste",
+   "preco": 6462,
+   "quando": "2026-12-18T10:12:53.202066-03:00"
   },
   "cabo frio": {
    "nome": "Cabo Frio",
@@ -690,6 +1013,21 @@
    "preco": 557,
    "quando": "2026-12-18T03:22:25.430437-03:00"
   },
+  "caza": {
+   "nome": "Cazã",
+   "preco": 10318,
+   "quando": "2026-12-18T10:12:53.202066-03:00"
+  },
+  "copenhague": {
+   "nome": "Copenhague",
+   "preco": 6109,
+   "quando": "2026-12-18T10:12:53.202066-03:00"
+  },
+  "cracovia": {
+   "nome": "Cracóvia",
+   "preco": 6472,
+   "quando": "2026-12-18T10:12:53.202066-03:00"
+  },
   "cuiaba": {
    "nome": "Cuiabá",
    "preco": 737,
@@ -700,10 +1038,35 @@
    "preco": 467,
    "quando": "2026-12-18T03:22:25.430437-03:00"
   },
+  "dublin": {
+   "nome": "Dublin",
+   "preco": 4778,
+   "quando": "2026-12-18T10:12:53.202066-03:00"
+  },
+  "dubrovnik": {
+   "nome": "Dubrovnik",
+   "preco": 6729,
+   "quando": "2026-12-18T10:12:53.202066-03:00"
+  },
+  "edimburgo": {
+   "nome": "Edimburgo",
+   "preco": 6160,
+   "quando": "2026-12-18T10:12:53.202066-03:00"
+  },
+  "estocolmo": {
+   "nome": "Estocolmo",
+   "preco": 5477,
+   "quando": "2026-12-18T10:12:53.202066-03:00"
+  },
   "fernando de noronha": {
    "nome": "Fernando de Noronha",
    "preco": 1596,
    "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "florenca": {
+   "nome": "Florença",
+   "preco": 5563,
+   "quando": "2026-12-18T10:12:53.202066-03:00"
   },
   "florianopolis": {
    "nome": "Florianópolis",
@@ -720,10 +1083,35 @@
    "preco": 818,
    "quando": "2026-12-18T03:22:25.430437-03:00"
   },
+  "glasgow": {
+   "nome": "Glasgow",
+   "preco": 6108,
+   "quando": "2026-12-18T10:12:53.202066-03:00"
+  },
   "goiania": {
    "nome": "Goiânia",
    "preco": 474,
    "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "granada": {
+   "nome": "Granada",
+   "preco": 6188,
+   "quando": "2026-12-18T10:12:53.202066-03:00"
+  },
+  "hamburgo": {
+   "nome": "Hamburgo",
+   "preco": 5677,
+   "quando": "2026-12-18T10:12:53.202066-03:00"
+  },
+  "helsinque": {
+   "nome": "Helsinque",
+   "preco": 4710,
+   "quando": "2026-12-18T10:12:53.202066-03:00"
+  },
+  "ilha terceira": {
+   "nome": "Ilha Terceira",
+   "preco": 9261,
+   "quando": "2026-12-18T10:12:53.202066-03:00"
   },
   "ilheus": {
    "nome": "Ilhéus",
@@ -755,6 +1143,16 @@
    "preco": 580,
    "quando": "2026-12-18T03:22:25.430437-03:00"
   },
+  "lisboa": {
+   "nome": "Lisboa",
+   "preco": 4317,
+   "quando": "2026-12-18T10:12:53.202066-03:00"
+  },
+  "londres": {
+   "nome": "Londres",
+   "preco": 3633,
+   "quando": "2026-12-18T10:12:53.202066-03:00"
+  },
   "londrina": {
    "nome": "Londrina",
    "preco": 572,
@@ -770,15 +1168,55 @@
    "preco": 1406,
    "quando": "2026-12-18T03:22:25.430437-03:00"
   },
+  "madrid": {
+   "nome": "Madrid",
+   "preco": 3616,
+   "quando": "2026-12-18T10:12:53.202066-03:00"
+  },
+  "malta": {
+   "nome": "Malta",
+   "preco": 5189,
+   "quando": "2026-12-18T10:12:53.202066-03:00"
+  },
   "manaus": {
    "nome": "Manaus",
    "preco": 1094,
    "quando": "2026-12-18T03:22:25.430437-03:00"
   },
+  "manchester": {
+   "nome": "Manchester",
+   "preco": 5300,
+   "quando": "2026-12-18T10:12:53.202066-03:00"
+  },
   "maringa": {
    "nome": "Maringá",
    "preco": 617,
    "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "milao": {
+   "nome": "Milão",
+   "preco": 4466,
+   "quando": "2026-12-18T10:12:53.202066-03:00"
+  },
+  "moscou": {
+   "nome": "Moscou",
+   "preco": 9592,
+   "quando": "2026-12-18T10:12:53.202066-03:00"
+  },
+  "munique": {
+   "nome": "Munique",
+   "preco": 5150,
+   "quando": "2026-12-18T10:12:53.202066-03:00"
+  },
+  "mykonos": {
+   "nome": "Mykonos",
+   "preco": 6189,
+   "quando": "2026-12-18T10:12:53.202066-03:00"
+  },
+  "napoles": {
+   "nome": "Nápoles",
+   "preco": 5250,
+   "quando": "2026-12-18T10:12:53.202066-03:00"
   },
   "natal": {
    "nome": "Natal",
@@ -790,10 +1228,30 @@
    "preco": 379,
    "quando": "2026-12-18T03:22:25.430437-03:00"
   },
+  "nice": {
+   "nome": "Nice",
+   "preco": 5183,
+   "quando": "2026-12-18T10:12:53.202066-03:00"
+  },
+  "oslo": {
+   "nome": "Oslo",
+   "preco": 6256,
+   "quando": "2026-12-18T10:12:53.202066-03:00"
+  },
+  "pafos": {
+   "nome": "Pafos",
+   "preco": 9525,
+   "quando": "2026-12-18T10:12:53.202066-03:00"
+  },
   "palmas": {
    "nome": "Palmas",
    "preco": 654,
    "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "paris": {
+   "nome": "Paris",
+   "preco": 4034,
+   "quando": "2026-12-18T10:12:53.202066-03:00"
   },
   "pelotas": {
    "nome": "Pelotas",
@@ -805,6 +1263,11 @@
    "preco": 964,
    "quando": "2026-12-18T03:22:25.430437-03:00"
   },
+  "porto": {
+   "nome": "Porto",
+   "preco": 3570,
+   "quando": "2026-12-18T10:12:53.202066-03:00"
+  },
   "porto alegre": {
    "nome": "Porto Alegre",
    "preco": 659,
@@ -815,10 +1278,20 @@
    "preco": 910,
    "quando": "2026-12-18T03:22:25.430437-03:00"
   },
+  "praga": {
+   "nome": "Praga",
+   "preco": 5767,
+   "quando": "2026-12-18T10:12:53.202066-03:00"
+  },
   "recife": {
    "nome": "Recife",
    "preco": 1085,
    "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "reykjavik": {
+   "nome": "Reykjavik",
+   "preco": 6528,
+   "quando": "2026-12-18T10:12:53.202066-03:00"
   },
   "ribeirao preto": {
    "nome": "Ribeirão Preto",
@@ -835,6 +1308,11 @@
    "preco": 360,
    "quando": "2026-12-18T03:22:25.430437-03:00"
   },
+  "roma": {
+   "nome": "Roma",
+   "preco": 4473,
+   "quando": "2026-12-18T10:12:53.202066-03:00"
+  },
   "rondonopolis": {
    "nome": "Rondonópolis",
    "preco": 565,
@@ -850,6 +1328,11 @@
    "preco": 1272,
    "quando": "2026-12-18T03:22:25.430437-03:00"
   },
+  "santorini": {
+   "nome": "Santorini",
+   "preco": 6192,
+   "quando": "2026-12-18T10:12:53.202066-03:00"
+  },
   "sao jose dos campos": {
    "nome": "São José dos Campos",
    "preco": 909,
@@ -859,6 +1342,16 @@
    "nome": "São Luís",
    "preco": 860,
    "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "sao petersburgo": {
+   "nome": "São Petersburgo",
+   "preco": 9718,
+   "quando": "2026-12-18T10:12:53.202066-03:00"
+  },
+  "sevilha": {
+   "nome": "Sevilha",
+   "preco": 4728,
+   "quando": "2026-12-18T10:12:53.202066-03:00"
   },
   "sinop": {
    "nome": "Sinop",
@@ -870,26 +1363,51 @@
    "preco": 877,
    "quando": "2026-12-18T03:22:25.430437-03:00"
   },
+  "tromsø": {
+   "nome": "Tromsø",
+   "preco": 7547,
+   "quando": "2026-12-18T10:12:53.202066-03:00"
+  },
   "uberlandia": {
    "nome": "Uberlândia",
    "preco": 589,
    "quando": "2026-12-18T03:22:25.430437-03:00"
   },
+  "valencia": {
+   "nome": "Valência",
+   "preco": 4424,
+   "quando": "2026-12-18T10:12:53.202066-03:00"
+  },
+  "veneza": {
+   "nome": "Veneza",
+   "preco": 4860,
+   "quando": "2026-12-18T10:12:53.202066-03:00"
+  },
+  "viena": {
+   "nome": "Viena",
+   "preco": 5120,
+   "quando": "2026-12-18T10:12:53.202066-03:00"
+  },
   "vitoria": {
    "nome": "Vitória",
    "preco": 473,
    "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "zurique": {
+   "nome": "Zurique",
+   "preco": 4796,
+   "quando": "2026-12-18T10:12:53.202066-03:00"
   }
  },
  "rotacao": {
-  "economica": 2,
-  "executiva": 1
+  "economica": 3,
+  "executiva": 2
  },
  "ultima": {
-  "economica": "2026-12-18T03:22:25.430437-03:00",
-  "executiva": "2026-12-17T21:55:45.019501-03:00"
+  "economica": "2026-12-18T10:12:53.202066-03:00",
+  "executiva": "2026-12-18T10:12:53.202066-03:00"
  },
  "uso": {
-  "2026-12": 3
+  "2026-12": 5
  }
 }
