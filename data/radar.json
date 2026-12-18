@@ -133,6 +133,7 @@
     "https://pontospravoar.com/cartoes-transporte-japao-suica-pasmo-icoca": "2026-12-17T21:56:21.678192-03:00",
     "https://pontospravoar.com/clientes-santander-terao-aumento-na-anuidade-de-tres-cartoes-em-2027": "2026-12-17T21:56:21.678192-03:00",
     "https://pontospravoar.com/compras-natal-ganhe-ate-15-pontos-real-livelo": "2026-12-17T21:56:21.678192-03:00",
+    "https://pontospravoar.com/compras-no-japao-dicas-pagamentos-passeios": "2026-12-18T13:40:28.271425-03:00",
     "https://pontospravoar.com/cupons-mercado-livre-aproveite-ate-100-reais-off-nesta-sexta-feira": "2026-12-18T10:13:04.205827-03:00",
     "https://pontospravoar.com/encontre-ofertas-mais-praticidade-grupo-promocoes-ppv": "2026-12-17T21:56:21.678192-03:00",
     "https://pontospravoar.com/hoteis-litoral-encontre-hospedagens-perto-praia-a-235-reais": "2026-12-18T10:13:04.205827-03:00",
@@ -158,7 +159,7 @@
   },
   "secret_flying": {
    "avisou_falha": false,
-   "falhas": 0,
+   "falhas": 1,
    "iniciada": true,
    "vistos": {
     "https://www.secretflying.com/posts/97-cents-flights-on-many-european-routes-members-only": "2026-12-17T21:56:21.678192-03:00",
