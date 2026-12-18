@@ -159,7 +159,7 @@
   },
   "secret_flying": {
    "avisou_falha": false,
-   "falhas": 1,
+   "falhas": 0,
    "iniciada": true,
    "vistos": {
     "https://www.secretflying.com/posts/97-cents-flights-on-many-european-routes-members-only": "2026-12-17T21:56:21.678192-03:00",
