@@ -7,16 +7,40 @@
     4750
    ]
   ],
+  "economica|anchorage": [
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    9328
+   ]
+  ],
   "economica|aracaju": [
    [
     "2026-12-18T03:22:25.430437-03:00",
     984
    ]
   ],
+  "economica|asheville": [
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    6694
+   ]
+  ],
   "economica|atenas": [
    [
     "2026-12-18T10:12:53.202066-03:00",
     5320
+   ]
+  ],
+  "economica|atlanta": [
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    6334
+   ]
+  ],
+  "economica|austin": [
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    4450
    ]
   ],
   "economica|barcelona": [
@@ -67,6 +91,18 @@
     5587
    ]
   ],
+  "economica|boston": [
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    3714
+   ]
+  ],
+  "economica|bozeman": [
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    8435
+   ]
+  ],
   "economica|brasilia": [
    [
     "2026-12-18T03:22:25.430437-03:00",
@@ -85,10 +121,22 @@
     455
    ]
   ],
+  "economica|calgary": [
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    4169
+   ]
+  ],
   "economica|campo grande": [
    [
     "2026-12-18T03:22:25.430437-03:00",
     788
+   ]
+  ],
+  "economica|cancun": [
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    2332
    ]
   ],
   "economica|caxias do sul": [
@@ -101,6 +149,30 @@
    [
     "2026-12-18T10:12:53.202066-03:00",
     10318
+   ]
+  ],
+  "economica|charleston": [
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    7610
+   ]
+  ],
+  "economica|charlottetown": [
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    10225
+   ]
+  ],
+  "economica|chicago": [
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    3629
+   ]
+  ],
+  "economica|cidade do mexico": [
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    2942
    ]
   ],
   "economica|copenhague": [
@@ -127,6 +199,24 @@
     467
    ]
   ],
+  "economica|dallas": [
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    6376
+   ]
+  ],
+  "economica|denver": [
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    4883
+   ]
+  ],
+  "economica|dominica": [
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    14895
+   ]
+  ],
   "economica|dublin": [
    [
     "2026-12-18T10:12:53.202066-03:00",
@@ -151,10 +241,22 @@
     5477
    ]
   ],
+  "economica|fairbanks": [
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    9395
+   ]
+  ],
   "economica|fernando de noronha": [
    [
     "2026-12-18T03:22:25.430437-03:00",
     1596
+   ]
+  ],
+  "economica|filadelfia": [
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    4753
    ]
   ],
   "economica|florenca": [
@@ -167,6 +269,12 @@
    [
     "2026-12-18T03:22:25.430437-03:00",
     367
+   ]
+  ],
+  "economica|fort lauderdale": [
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    2767
    ]
   ],
   "economica|fortaleza": [
@@ -197,6 +305,16 @@
    [
     "2026-12-18T10:12:53.202066-03:00",
     6188
+   ],
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    7000
+   ]
+  ],
+  "economica|halifax": [
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    5219
    ]
   ],
   "economica|hamburgo": [
@@ -209,6 +327,18 @@
    [
     "2026-12-18T10:12:53.202066-03:00",
     4710
+   ]
+  ],
+  "economica|honolulu": [
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    8629
+   ]
+  ],
+  "economica|houston": [
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    4997
    ]
   ],
   "economica|ilha terceira": [
@@ -253,6 +383,30 @@
     580
    ]
   ],
+  "economica|kailua": [
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    9328
+   ]
+  ],
+  "economica|kauai": [
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    11710
+   ]
+  ],
+  "economica|key west": [
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    5457
+   ]
+  ],
+  "economica|las vegas": [
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    4724
+   ]
+  ],
   "economica|lisboa": [
    [
     "2026-12-18T10:12:53.202066-03:00",
@@ -269,6 +423,12 @@
    [
     "2026-12-18T03:22:25.430437-03:00",
     572
+   ]
+  ],
+  "economica|los angeles": [
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    5013
    ]
   ],
   "economica|macapa": [
@@ -313,10 +473,22 @@
     617
    ]
   ],
+  "economica|miami": [
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    2767
+   ]
+  ],
   "economica|milao": [
    [
     "2026-12-18T10:12:53.202066-03:00",
     4466
+   ]
+  ],
+  "economica|montreal": [
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    3085
    ]
   ],
   "economica|moscou": [
@@ -343,6 +515,12 @@
     5250
    ]
   ],
+  "economica|nashville": [
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    6318
+   ]
+  ],
   "economica|natal": [
    [
     "2026-12-18T03:22:25.430437-03:00",
@@ -361,10 +539,34 @@
     5183
    ]
   ],
+  "economica|nova iorque": [
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    3049
+   ]
+  ],
+  "economica|nova orleans": [
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    6387
+   ]
+  ],
+  "economica|orlando": [
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    2763
+   ]
+  ],
   "economica|oslo": [
    [
     "2026-12-18T10:12:53.202066-03:00",
     6256
+   ]
+  ],
+  "economica|ottawa": [
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    3953
    ]
   ],
   "economica|pafos": [
@@ -397,6 +599,18 @@
     964
    ]
   ],
+  "economica|phoenix": [
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    5124
+   ]
+  ],
+  "economica|portland": [
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    7522
+   ]
+  ],
   "economica|porto": [
    [
     "2026-12-18T10:12:53.202066-03:00",
@@ -419,6 +633,24 @@
    [
     "2026-12-18T10:12:53.202066-03:00",
     5767
+   ]
+  ],
+  "economica|puerto vallarta": [
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    4670
+   ]
+  ],
+  "economica|punta cana": [
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    2271
+   ]
+  ],
+  "economica|quebec": [
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    3956
    ]
   ],
   "economica|recife": [
@@ -469,6 +701,18 @@
     812
    ]
   ],
+  "economica|san antonio": [
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    7406
+   ]
+  ],
+  "economica|san diego": [
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    4707
+   ]
+  ],
   "economica|santarem": [
    [
     "2026-12-18T03:22:25.430437-03:00",
@@ -479,6 +723,18 @@
    [
     "2026-12-18T10:12:53.202066-03:00",
     6192
+   ]
+  ],
+  "economica|sao francisco": [
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    4997
+   ]
+  ],
+  "economica|sao joao da terra nova": [
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    7502
    ]
   ],
   "economica|sao jose dos campos": [
@@ -499,6 +755,18 @@
     9718
    ]
   ],
+  "economica|savannah": [
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    5789
+   ]
+  ],
+  "economica|seattle": [
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    5738
+   ]
+  ],
   "economica|sevilha": [
    [
     "2026-12-18T10:12:53.202066-03:00",
@@ -511,10 +779,28 @@
     907
    ]
   ],
+  "economica|st. louis": [
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    6074
+   ]
+  ],
+  "economica|tampa": [
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    2824
+   ]
+  ],
   "economica|teresina": [
    [
     "2026-12-18T03:22:25.430437-03:00",
     877
+   ]
+  ],
+  "economica|toronto": [
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    3224
    ]
   ],
   "economica|tromsø": [
@@ -535,6 +821,12 @@
     4424
    ]
   ],
+  "economica|vancouver": [
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    4107
+   ]
+  ],
   "economica|veneza": [
    [
     "2026-12-18T10:12:53.202066-03:00",
@@ -551,6 +843,18 @@
    [
     "2026-12-18T03:22:25.430437-03:00",
     473
+   ]
+  ],
+  "economica|washington, d.c.": [
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    3948
+   ]
+  ],
+  "economica|winnipeg": [
+   [
+    "2026-12-18T14:10:37.382799-03:00",
+    4161
    ]
   ],
   "economica|zurique": [
@@ -938,15 +1242,35 @@
    "preco": 4750,
    "quando": "2026-12-18T10:12:53.202066-03:00"
   },
+  "anchorage": {
+   "nome": "Anchorage",
+   "preco": 9328,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
+  },
   "aracaju": {
    "nome": "Aracaju",
    "preco": 984,
    "quando": "2026-12-18T03:22:25.430437-03:00"
   },
+  "asheville": {
+   "nome": "Asheville",
+   "preco": 6694,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
+  },
   "atenas": {
    "nome": "Atenas",
    "preco": 5320,
    "quando": "2026-12-18T10:12:53.202066-03:00"
+  },
+  "atlanta": {
+   "nome": "Atlanta",
+   "preco": 6334,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
+  },
+  "austin": {
+   "nome": "Austin",
+   "preco": 4450,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
   },
   "barcelona": {
    "nome": "Barcelona",
@@ -988,6 +1312,16 @@
    "preco": 5587,
    "quando": "2026-12-18T10:12:53.202066-03:00"
   },
+  "boston": {
+   "nome": "Boston",
+   "preco": 3714,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
+  },
+  "bozeman": {
+   "nome": "Bozeman",
+   "preco": 8435,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
+  },
   "brasilia": {
    "nome": "Brasília",
    "preco": 633,
@@ -1003,10 +1337,20 @@
    "preco": 455,
    "quando": "2026-12-18T03:22:25.430437-03:00"
   },
+  "calgary": {
+   "nome": "Calgary",
+   "preco": 4169,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
+  },
   "campo grande": {
    "nome": "Campo Grande",
    "preco": 788,
    "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "cancun": {
+   "nome": "Cancún",
+   "preco": 2332,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
   },
   "caxias do sul": {
    "nome": "Caxias do Sul",
@@ -1017,6 +1361,26 @@
    "nome": "Cazã",
    "preco": 10318,
    "quando": "2026-12-18T10:12:53.202066-03:00"
+  },
+  "charleston": {
+   "nome": "Charleston",
+   "preco": 7610,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
+  },
+  "charlottetown": {
+   "nome": "Charlottetown",
+   "preco": 10225,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
+  },
+  "chicago": {
+   "nome": "Chicago",
+   "preco": 3629,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
+  },
+  "cidade do mexico": {
+   "nome": "Cidade do México",
+   "preco": 2942,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
   },
   "copenhague": {
    "nome": "Copenhague",
@@ -1038,6 +1402,21 @@
    "preco": 467,
    "quando": "2026-12-18T03:22:25.430437-03:00"
   },
+  "dallas": {
+   "nome": "Dallas",
+   "preco": 6376,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
+  },
+  "denver": {
+   "nome": "Denver",
+   "preco": 4883,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
+  },
+  "dominica": {
+   "nome": "Dominica",
+   "preco": 14895,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
+  },
   "dublin": {
    "nome": "Dublin",
    "preco": 4778,
@@ -1058,10 +1437,20 @@
    "preco": 5477,
    "quando": "2026-12-18T10:12:53.202066-03:00"
   },
+  "fairbanks": {
+   "nome": "Fairbanks",
+   "preco": 9395,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
+  },
   "fernando de noronha": {
    "nome": "Fernando de Noronha",
    "preco": 1596,
    "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "filadelfia": {
+   "nome": "Filadélfia",
+   "preco": 4753,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
   },
   "florenca": {
    "nome": "Florença",
@@ -1072,6 +1461,11 @@
    "nome": "Florianópolis",
    "preco": 367,
    "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "fort lauderdale": {
+   "nome": "Fort Lauderdale",
+   "preco": 2767,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
   },
   "fortaleza": {
    "nome": "Fortaleza",
@@ -1095,8 +1489,13 @@
   },
   "granada": {
    "nome": "Granada",
-   "preco": 6188,
-   "quando": "2026-12-18T10:12:53.202066-03:00"
+   "preco": 7000,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
+  },
+  "halifax": {
+   "nome": "Halifax",
+   "preco": 5219,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
   },
   "hamburgo": {
    "nome": "Hamburgo",
@@ -1107,6 +1506,16 @@
    "nome": "Helsinque",
    "preco": 4710,
    "quando": "2026-12-18T10:12:53.202066-03:00"
+  },
+  "honolulu": {
+   "nome": "Honolulu",
+   "preco": 8629,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
+  },
+  "houston": {
+   "nome": "Houston",
+   "preco": 4997,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
   },
   "ilha terceira": {
    "nome": "Ilha Terceira",
@@ -1143,6 +1552,26 @@
    "preco": 580,
    "quando": "2026-12-18T03:22:25.430437-03:00"
   },
+  "kailua": {
+   "nome": "Kailua",
+   "preco": 9328,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
+  },
+  "kauai": {
+   "nome": "Kauai",
+   "preco": 11710,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
+  },
+  "key west": {
+   "nome": "Key West",
+   "preco": 5457,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
+  },
+  "las vegas": {
+   "nome": "Las Vegas",
+   "preco": 4724,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
+  },
   "lisboa": {
    "nome": "Lisboa",
    "preco": 4317,
@@ -1157,6 +1586,11 @@
    "nome": "Londrina",
    "preco": 572,
    "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "los angeles": {
+   "nome": "Los Angeles",
+   "preco": 5013,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
   },
   "macapa": {
    "nome": "Macapá",
@@ -1193,10 +1627,20 @@
    "preco": 617,
    "quando": "2026-12-18T03:22:25.430437-03:00"
   },
+  "miami": {
+   "nome": "Miami",
+   "preco": 2767,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
+  },
   "milao": {
    "nome": "Milão",
    "preco": 4466,
    "quando": "2026-12-18T10:12:53.202066-03:00"
+  },
+  "montreal": {
+   "nome": "Montreal",
+   "preco": 3085,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
   },
   "moscou": {
    "nome": "Moscou",
@@ -1218,6 +1662,11 @@
    "preco": 5250,
    "quando": "2026-12-18T10:12:53.202066-03:00"
   },
+  "nashville": {
+   "nome": "Nashville",
+   "preco": 6318,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
+  },
   "natal": {
    "nome": "Natal",
    "preco": 1055,
@@ -1233,10 +1682,30 @@
    "preco": 5183,
    "quando": "2026-12-18T10:12:53.202066-03:00"
   },
+  "nova iorque": {
+   "nome": "Nova Iorque",
+   "preco": 3049,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
+  },
+  "nova orleans": {
+   "nome": "Nova Orleans",
+   "preco": 6387,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
+  },
+  "orlando": {
+   "nome": "Orlando",
+   "preco": 2763,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
+  },
   "oslo": {
    "nome": "Oslo",
    "preco": 6256,
    "quando": "2026-12-18T10:12:53.202066-03:00"
+  },
+  "ottawa": {
+   "nome": "Ottawa",
+   "preco": 3953,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
   },
   "pafos": {
    "nome": "Pafos",
@@ -1263,6 +1732,16 @@
    "preco": 964,
    "quando": "2026-12-18T03:22:25.430437-03:00"
   },
+  "phoenix": {
+   "nome": "Phoenix",
+   "preco": 5124,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
+  },
+  "portland": {
+   "nome": "Portland",
+   "preco": 7522,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
+  },
   "porto": {
    "nome": "Porto",
    "preco": 3570,
@@ -1282,6 +1761,21 @@
    "nome": "Praga",
    "preco": 5767,
    "quando": "2026-12-18T10:12:53.202066-03:00"
+  },
+  "puerto vallarta": {
+   "nome": "Puerto Vallarta",
+   "preco": 4670,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
+  },
+  "punta cana": {
+   "nome": "Punta Cana",
+   "preco": 2271,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
+  },
+  "quebec": {
+   "nome": "Quebec",
+   "preco": 3956,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
   },
   "recife": {
    "nome": "Recife",
@@ -1323,6 +1817,16 @@
    "preco": 812,
    "quando": "2026-12-18T03:22:25.430437-03:00"
   },
+  "san antonio": {
+   "nome": "San Antonio",
+   "preco": 7406,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
+  },
+  "san diego": {
+   "nome": "San Diego",
+   "preco": 4707,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
+  },
   "santarem": {
    "nome": "Santarém",
    "preco": 1272,
@@ -1332,6 +1836,16 @@
    "nome": "Santorini",
    "preco": 6192,
    "quando": "2026-12-18T10:12:53.202066-03:00"
+  },
+  "sao francisco": {
+   "nome": "São Francisco",
+   "preco": 4997,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
+  },
+  "sao joao da terra nova": {
+   "nome": "São João da Terra Nova",
+   "preco": 7502,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
   },
   "sao jose dos campos": {
    "nome": "São José dos Campos",
@@ -1348,6 +1862,16 @@
    "preco": 9718,
    "quando": "2026-12-18T10:12:53.202066-03:00"
   },
+  "savannah": {
+   "nome": "Savannah",
+   "preco": 5789,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
+  },
+  "seattle": {
+   "nome": "Seattle",
+   "preco": 5738,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
+  },
   "sevilha": {
    "nome": "Sevilha",
    "preco": 4728,
@@ -1358,10 +1882,25 @@
    "preco": 907,
    "quando": "2026-12-18T03:22:25.430437-03:00"
   },
+  "st. louis": {
+   "nome": "St. Louis",
+   "preco": 6074,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
+  },
+  "tampa": {
+   "nome": "Tampa",
+   "preco": 2824,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
+  },
   "teresina": {
    "nome": "Teresina",
    "preco": 877,
    "quando": "2026-12-18T03:22:25.430437-03:00"
+  },
+  "toronto": {
+   "nome": "Toronto",
+   "preco": 3224,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
   },
   "tromsø": {
    "nome": "Tromsø",
@@ -1378,6 +1917,11 @@
    "preco": 4424,
    "quando": "2026-12-18T10:12:53.202066-03:00"
   },
+  "vancouver": {
+   "nome": "Vancouver",
+   "preco": 4107,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
+  },
   "veneza": {
    "nome": "Veneza",
    "preco": 4860,
@@ -1393,6 +1937,16 @@
    "preco": 473,
    "quando": "2026-12-18T03:22:25.430437-03:00"
   },
+  "washington, d.c.": {
+   "nome": "Washington, D.C.",
+   "preco": 3948,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
+  },
+  "winnipeg": {
+   "nome": "Winnipeg",
+   "preco": 4161,
+   "quando": "2026-12-18T14:10:37.382799-03:00"
+  },
   "zurique": {
    "nome": "Zurique",
    "preco": 4796,
@@ -1400,14 +1954,14 @@
   }
  },
  "rotacao": {
-  "economica": 3,
+  "economica": 4,
   "executiva": 2
  },
  "ultima": {
-  "economica": "2026-12-18T10:12:53.202066-03:00",
+  "economica": "2026-12-18T14:10:37.382799-03:00",
   "executiva": "2026-12-18T10:12:53.202066-03:00"
  },
  "uso": {
-  "2026-12": 5
+  "2026-12": 6
  }
 }
