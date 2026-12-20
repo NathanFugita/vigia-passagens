@@ -252,12 +252,13 @@
   },
   "secret_flying": {
    "avisou_falha": false,
-   "falhas": 1,
+   "falhas": 0,
    "iniciada": true,
    "vistos": {
     "https://www.secretflying.com/posts/5-damrei-angkor-hotel-in-siem-reap-cambodia-for-only-34-usd-per-night": "2026-12-18T22:10:48.720235-03:00",
     "https://www.secretflying.com/posts/97-cents-flights-on-many-european-routes-members-only": "2026-12-17T21:56:21.678192-03:00",
     "https://www.secretflying.com/posts/aguadilla-puerto-rico-to-orlando-florida-for-only-302-usd-roundtrip": "2026-12-20T13:40:21.659689-03:00",
+    "https://www.secretflying.com/posts/berlin-germany-to-san-jose-del-cabo-mexico-for-only-e464-roundtrip": "2026-12-20T15:40:23.551766-03:00",
     "https://www.secretflying.com/posts/boston-gothenburg-sweden-342-roundtrip": "2026-12-19T11:10:24.129800-03:00",
     "https://www.secretflying.com/posts/boston-to-casablanca-morocco-for-only-563-roundtrip": "2026-12-18T21:30:36.261905-03:00",
     "https://www.secretflying.com/posts/boston-to-helsinki-finland-for-only-386-roundtrip": "2026-12-18T15:12:18.414957-03:00",
@@ -301,6 +302,7 @@
     "https://www.secretflying.com/posts/non-stop-from-dallas-texas-to-las-vegas-vice-versa-for-only-35-roundtrip": "2026-12-17T21:56:21.678192-03:00",
     "https://www.secretflying.com/posts/non-stop-from-san-antonio-texas-to-mexico-city-mexico-for-only-191-roundtrip": "2026-12-18T14:10:39.958691-03:00",
     "https://www.secretflying.com/posts/oslo-norway-seattle-usa-e354-roundtrip": "2026-12-19T06:40:25.185514-03:00",
+    "https://www.secretflying.com/posts/ottawa-canada-cancun-mexico-353-cad-roundtrip": "2026-12-20T15:40:23.551766-03:00",
     "https://www.secretflying.com/posts/paris-france-reunion-e398-roundtrip": "2026-12-18T10:13:04.205827-03:00",
     "https://www.secretflying.com/posts/perth-australia-to-phuket-thailand-for-only-310-aud-roundtrip": "2026-12-18T22:10:48.720235-03:00",
     "https://www.secretflying.com/posts/phoenix-arizona-to-los-angeles-vice-versa-for-only-78-roundtrip": "2026-12-18T03:22:31.468893-03:00",
