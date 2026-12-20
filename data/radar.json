@@ -129,6 +129,7 @@
     "https://passageirodeprimeira.com/grupos-promo-gratuitos-whatsapp": "2026-12-17T21:56:21.678192-03:00",
     "https://passageirodeprimeira.com/hilton-honors-da-10-000-pontos-bonus-a-cada-cinco-estadias": "2026-12-17T21:56:21.678192-03:00",
     "https://passageirodeprimeira.com/hoteis-em-destinos-turisticos-a-partir-de-r-597-por-noite-para-duas-pessoas-na-azul-viagens": "2026-12-18T17:50:25.099321-03:00",
+    "https://passageirodeprimeira.com/hoteis-para-colocar-sua-lista-de-desejos-2027": "2026-12-20T15:30:28.527516-03:00",
     "https://passageirodeprimeira.com/hotel-da-universal-em-orlando-com-diarias-a-partir-de-r-711-ou-53-mil-pontos-azul": "2026-12-18T16:30:30.922421-03:00",
     "https://passageirodeprimeira.com/ida-volta-para-madri-por-r-2-02342-taxas-trecho-pela-livelo-confira-passo-a-passo": "2026-12-17T21:56:21.678192-03:00",
     "https://passageirodeprimeira.com/insider-a-partir-de-r59-no-mercado-livre": "2026-12-17T21:56:21.678192-03:00",
@@ -251,7 +252,7 @@
   },
   "secret_flying": {
    "avisou_falha": false,
-   "falhas": 0,
+   "falhas": 1,
    "iniciada": true,
    "vistos": {
     "https://www.secretflying.com/posts/5-damrei-angkor-hotel-in-siem-reap-cambodia-for-only-34-usd-per-night": "2026-12-18T22:10:48.720235-03:00",
