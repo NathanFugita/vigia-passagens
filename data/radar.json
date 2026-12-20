@@ -168,6 +168,7 @@
     "https://passageirodeprimeira.com/termina-hoje-cartao-azul-itau-reduz-meta-de-gastos-para-zerar-anuidade-e-oferece-ate-40-mil-pontos-em-novas-adesoes": "2026-12-18T18:10:26.618028-03:00",
     "https://passageirodeprimeira.com/transfira-pontos-livelo-dinheiro-para-a-azul-milheiro-a-partir-de-r-1331": "2026-12-17T21:56:21.678192-03:00",
     "https://passageirodeprimeira.com/trecho-para-miami-a-partir-89-mil-pontos-azul-ou-r-1-184-taxas": "2026-12-17T21:56:21.678192-03:00",
+    "https://passageirodeprimeira.com/turkish-airlines-inaugura-nova-sala-vip-no-aeroporto-de-hong-kong": "2026-12-20T17:20:24.770060-03:00",
     "https://passageirodeprimeira.com/ultimas-horas-cartao-latam-pass-itau-oferece-anuidade-gratis-com-meta-de-gastos-reduzida-e-ate-40-mil-pontos-bonus": "2026-12-18T19:40:22.777918-03:00",
     "https://passageirodeprimeira.com/ultimo-dia-para-ganhar-ate-80-000-pontos-bonus-ao-pedir-o-seu-cartao-azul-itau": "2026-12-19T09:10:21.336790-03:00",
     "https://passageirodeprimeira.com/ultimo-dia-receba-ate-382-000-pontos-assinar-clube-livelo-premium-milheiro-a-partir-r-2455": "2026-12-20T10:00:33.088103-03:00",
@@ -255,7 +256,7 @@
   },
   "secret_flying": {
    "avisou_falha": false,
-   "falhas": 1,
+   "falhas": 0,
    "iniciada": true,
    "vistos": {
     "https://www.secretflying.com/posts/5-damrei-angkor-hotel-in-siem-reap-cambodia-for-only-34-usd-per-night": "2026-12-18T22:10:48.720235-03:00",
@@ -332,6 +333,7 @@
     "https://www.secretflying.com/posts/summer-seattle-palm-springs-ca-vice-versa-133-roundtrip": "2026-12-18T15:50:39.883166-03:00",
     "https://www.secretflying.com/posts/toronto-canada-fort-lauderdale-usa-233-cad-roundtrip": "2026-12-20T16:40:23.785089-03:00",
     "https://www.secretflying.com/posts/toronto-canada-orlando-usa-213-cad-roundtrip": "2026-12-20T10:30:30.700051-03:00",
+    "https://www.secretflying.com/posts/toronto-canada-to-montego-bay-jamaica-for-only-252-cad-roundtrip": "2026-12-20T17:20:24.770060-03:00",
     "https://www.secretflying.com/posts/uk-cities-to-cancun-mexico-for-only-250-roundtrip": "2026-12-20T12:30:29.946496-03:00",
     "https://www.secretflying.com/posts/us-cities-to-san-juan-puerto-rico-from-only-124-roundtrip": "2026-12-17T21:56:21.678192-03:00",
     "https://www.secretflying.com/posts/washington-dc-helsinki-finland-406-roundtrip": "2026-12-18T14:40:25.134400-03:00",
