@@ -4,7 +4,6 @@
   "milhas|cabo frio|5": "2026-12-21T12:30:33.845356-03:00",
   "milhas|palmas|7": "2026-12-21T11:10:27.627101-03:00",
   "milhas|salvador|18": "2026-12-20T12:50:24.197544-03:00",
-  "milhas||2-800": "2026-12-19T16:00:33.231566-03:00",
   "milhas||3-500": "2026-12-21T18:10:46.171576-03:00"
  },
  "fontes": {
@@ -349,7 +348,7 @@
   },
   "secret_flying": {
    "avisou_falha": false,
-   "falhas": 0,
+   "falhas": 1,
    "iniciada": true,
    "vistos": {
     "https://www.secretflying.com/posts/4-kamaniiya-petitenget-seminyak-in-bali-indonesia-for-only-23-usd-per-night": "2026-12-22T00:30:30.490437-03:00",
