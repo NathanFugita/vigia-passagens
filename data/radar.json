@@ -392,6 +392,7 @@
     "https://pontospravoar.com/radar-ppv-resumo-promocoes-acumulo-transferencia-pontos-dia-17-dezembro-2026": "2026-12-17T21:56:21.678192-03:00",
     "https://pontospravoar.com/radar-ppv-resumo-promocoes-acumulo-transferencia-pontos-dia-18-dezembro-2026": "2026-12-18T20:00:44.091277-03:00",
     "https://pontospravoar.com/radar-ppv-resumo-promocoes-acumulo-transferencia-pontos-dia-21-dezembro-2026": "2026-12-21T20:10:24.814333-03:00",
+    "https://pontospravoar.com/radar-ppv-resumo-promocoes-acumulo-transferencia-pontos-dia-23-dezembro-2026": "2026-12-23T20:10:41.815885-03:00",
     "https://pontospravoar.com/radisson-rewards-oferece-status-vip-apos-uma-unica-hospedagem": "2026-12-21T10:10:33.123704-03:00",
     "https://pontospravoar.com/receba-ate-60-porcento-bonus-transformar-cashback-meliuz-pontos-azul-fidelidade": "2026-12-17T21:56:21.678192-03:00",
     "https://pontospravoar.com/recife-fortaleza-opcoes-hoteisa-154-reais": "2026-12-21T11:10:27.627101-03:00",
@@ -422,7 +423,7 @@
   },
   "secret_flying": {
    "avisou_falha": false,
-   "falhas": 0,
+   "falhas": 1,
    "iniciada": true,
    "vistos": {
     "https://www.secretflying.com/posts/2-in-1-trip-milan-italy-to-kenya-egypt-for-only-e445-roundtrip": "2026-12-23T08:20:26.292867-03:00",
