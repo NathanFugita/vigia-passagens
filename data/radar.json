@@ -257,7 +257,8 @@
     "https://passageirodeprimeira.com/voe-de-fortaleza-para-paris-a-partir-de-89-mil-milhas-smiles-taxas": "2026-12-21T19:00:35.974585-03:00",
     "https://passageirodeprimeira.com/voe-para-mendoza-a-partir-de-44-mil-milhas-smiles-taxas": "2026-12-17T21:56:21.678192-03:00",
     "https://passageirodeprimeira.com/voe-para-st-martin-a-partir-de-76-mil-pontos-azul-ou-r-1-011-taxas": "2026-12-17T21:56:21.678192-03:00",
-    "https://passageirodeprimeira.com/voltou-ganhe-10-mil-milhas-bonus-assinando-o-clube-smiles-1-000": "2026-12-19T09:50:23.722549-03:00"
+    "https://passageirodeprimeira.com/voltou-ganhe-10-mil-milhas-bonus-assinando-o-clube-smiles-1-000": "2026-12-19T09:50:23.722549-03:00",
+    "https://passageirodeprimeira.com/voo-do-papai-noel-pode-ser-visto-ao-vivo-no-flightradar24": "2026-12-23T10:30:32.990605-03:00"
    }
   },
   "pontos_pra_voar": {
@@ -375,7 +376,7 @@
   },
   "secret_flying": {
    "avisou_falha": false,
-   "falhas": 0,
+   "falhas": 1,
    "iniciada": true,
    "vistos": {
     "https://www.secretflying.com/posts/2-in-1-trip-milan-italy-to-kenya-egypt-for-only-e445-roundtrip": "2026-12-23T08:20:26.292867-03:00",
