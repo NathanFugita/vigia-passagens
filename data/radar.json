@@ -361,7 +361,7 @@
   },
   "secret_flying": {
    "avisou_falha": false,
-   "falhas": 1,
+   "falhas": 0,
    "iniciada": true,
    "vistos": {
     "https://www.secretflying.com/posts/4-kamaniiya-petitenget-seminyak-in-bali-indonesia-for-only-23-usd-per-night": "2026-12-22T00:30:30.490437-03:00",
@@ -389,6 +389,7 @@
     "https://www.secretflying.com/posts/chicago-to-san-juan-puerto-rico-for-only-209-roundtrip": "2026-12-21T16:40:25.682018-03:00",
     "https://www.secretflying.com/posts/dakar-senegal-to-milan-italy-for-only-311-usd-roundtrip": "2026-12-21T04:00:35.908612-03:00",
     "https://www.secretflying.com/posts/dallas-new-orleans-vice-versa-76-roundtrip": "2026-12-22T17:40:23.653324-03:00",
+    "https://www.secretflying.com/posts/dallas-texas-to-nashville-vice-versa-for-only-97-roundtrip": "2026-12-22T22:30:30.611076-03:00",
     "https://www.secretflying.com/posts/dallas-to-denver-vice-versa-for-only-107-roundtrip": "2026-12-17T21:56:21.678192-03:00",
     "https://www.secretflying.com/posts/delhi-india-to-hanoi-vietnam-for-only-246-usd-roundtrip": "2026-12-21T00:00:33.168763-03:00",
     "https://www.secretflying.com/posts/denver-colorado-to-hawaii-vice-versa-for-only-327-roundtrip": "2026-12-18T03:22:31.468893-03:00",
